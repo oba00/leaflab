@@ -2,6 +2,12 @@
 
 The initial handoff contains source and small retained scientific records only. Original images, model weights, adaptations, model archives and private application state are excluded. The Inspector can display its 940-row comparison and save/export metadata without them. This guide records the 3 October 2026 asset audit; it is not legal clearance, acquisition approval or a download script.
 
+For practical instructions, see [Getting datasets and model files](TEAM_ASSET_SETUP.md).
+Request project-trained checkpoints, adapters and large experiment outputs from
+the project owner only when needed. Download upstream bases and source datasets
+directly using the documented pins, retaining their notices. Neither route puts
+large files in Git or substitutes for exact prepared-data/runtime verification.
+
 ## What is unavailable without more assets
 
 | Function | Additional requirement | Current handoff status |

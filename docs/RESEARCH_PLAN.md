@@ -1,216 +1,112 @@
-# When is a VLM second opinion worth it?
+# Second-opinion research: completed work and remaining gates
 
-Portable staged research roadmap · 3 October 2026.
+Updated 5 October 2026. This page supersedes the earlier proposal-only roadmap.
+[Current status](CURRENT_STATUS.md) indexes the selected evidence and paper
+delivered with this refresh. It does not grant permission to execute another study.
 
-**Status:** design preparation and methodological review accepted; no new research
-result, audit execution, inference allowance or selector promotion is implied.
-This handoff refresh ships the roadmap, not authorization to execute its stages.
-The current Test Bench is manual; automatic routing remains conditional research.
+## Question and implementation
 
-Canonical omitted provenance in the original project: `docs/superpowers/specs/
-2026-10-03-vlm-second-opinion-research-design.md`, `docs/superpowers/plans/
-2026-10-03-vlm-second-opinion-research.md`, `outputs/research_notes/
-2026-10-03_second_opinion_inventory_member_c.md`, and the corresponding
-`2026-10-03_second_opinion_design_review.md` (Statistics ACCEPT C0/I0/M0).
-Those paths are provenance text, not links to files claimed to ship here.
+Can information available **before** a Qwen call identify a likely correction
+rather than a harmful override? Uncertainty alone is not incremental benefit:
+an uncertain specialist can still be more accurate than the second model.
 
-## Question, contribution and alternatives
+The completed source study fixed Compact `cross_source` as the primary expert,
+DINO B as auxiliary evidence and pretrained Qwen3-VL-4B as the second opinion.
+It used 580 exposed source-development images in 452 groups, historical held
+folds of 197/193/190 images, and the ordered labels
+`early_blight, late_blight, leaf_mold`. The 138 exposed validation images,
+940 comparison cases and Rachin images were excluded from this study.
 
-Can cheap specialist signals predict the **incremental benefit minus harm** of
-a fallible VLM second opinion under source shift and a total compute budget?
-Uncertainty alone is not benefit: an uncertain specialist may still outperform
-Qwen on that image. Candidate contribution is one compact benefit estimator,
-matched-cost controls for disagreement/transform features, and reproducible
-per-source help/harm evidence. Neither a new screen nor another model name is
-algorithmic novelty.
+Pre-call feature blocks were specialist confidence/margin/entropy (S), DINO
+signals and disagreement (D+A), and fixed encoding/brightness/blur responses (T).
+Four configurations were S, S+D+A, S+T and S+D+A+T. Two logistic models estimated
+correction probability minus harmful-override probability; matched difficulty
+targets and fixed confidence/entropy/disagreement/transform controls were retained.
+Truth, source IDs, Qwen answers, filenames and post-call timings were not router
+features. Group/image identities supported joining, splits and deterministic ties.
 
-Alternatives remain explicit: a new specialist sweep is not justified by existing
-failed source gates; an empirical pretrained/LoRA gain-regression paper is a
-lower-compute fallback with narrower novelty; benefit-aware selection is the
-chosen **proposal**, contingent on the cached audit and later validation.
+The frozen accounting was 6,380 production predictions plus nine cold-timing
+attempts, 16 model loads and 252 selector fits. Expert models were not trained
+by this study; no final deployment selector was fitted. Call ceilings were
+0/5/10/20/40/100%, applied within folds. Benefit policies could make fewer calls
+when predicted benefit was nonpositive. Equal ceilings are not matched actual
+calls or matched total cost.
 
-Closest primary work identified in the canonical design:
+## Completed milestones
 
-- [FrugalML, NeurIPS 2020](https://proceedings.neurips.cc/paper/2020/hash/789ba2ae4d335e8a2ad283a3f7effced-Abstract.html): learned sequential predictor choices under budget.
-- [Learning to Defer, ICML 2020](https://proceedings.mlr.press/v119/mozannar20b.html): prediction versus deferral.
-- [Unified Routing and Cascading, ICML 2025](https://proceedings.mlr.press/v267/dekoninck25a.html): routing/cascading/quality estimation.
-- [BOLT, ICLR 2026](https://proceedings.iclr.cc/paper_files/paper/2026/hash/054a9c9f6249eee0093a85ccee5b3313-Abstract-Conference.html): close confidence/margin/entropy/agreement-based multimodal refinement comparator.
-
-These references were verified in the canonical design, not re-fetched for this
-packaging task. No first-router, first-budgeted-VLM or inherited guarantee claim.
-A faithful earlier equivalent requires replication/extension framing. A homemade
-confidence rule must not be called a reproduction of FrugalML or BOLT.
-
-## Stages and owners
-
-| Stage | Deliverable | Gate |
+| Milestone | Current status | What it does not establish |
 |---|---|---|
-| 0: preparation | Design, inventory, closest work, methodological review | Written milestone approval; no results claimed |
-| 1: cached feasibility | Complete joins, help/harm/oracle report | Sufficient evidence, blocked, no headroom, or a decision packet |
-| 2: one frozen method | Feature/split/baseline/cost protocol and finite implementation/resource plan | Scientific/resource approval before fits or calls |
-| 3: bounded development | One selector family plus fixed controls and ablations | Matched-cost benefit or an honest negative result |
-| 4: independent validation | Locked policy on an approved unexposed panel | No post-test tuning; scope-appropriate uncertainty |
-| 5: paper/product | Reproducible claims; optional accepted automatic app mode | Human submission review and separate app acceptance |
+| Cached 940-case feasibility audit | Completed; exposed retrospective pairing | A new untouched test or learned benefit |
+| Source-only finite protocol and implementation | Completed with generated/runtime verification | General model readiness on another machine |
+| Fixed 580-image collection and selector analysis | Completed; accepted descriptive negative readout | Leakage-free nested generalization |
+| Paper synthesis | Draft complete; human academic review pending | Institutional approval, publication or human authorship |
+| Automatic app routing | Not promoted | No hidden default Qwen override |
+| Independent validation/new experiment | Not authorized by this handoff | No scheduled GPU run or turnkey training |
 
-Main integrates decisions; C owns paired admission/metrics/reproducibility; A
-specialist/features/group lineage; B Qwen/profile/cost. Existing Statistics reviews
-one stabilized milestone; Literature checks closest work when a method protocol
-is prepared. Record actual implementation, review and student contributions.
+## Main finding
 
-## Stage 1 — exact next milestone, saved files only
+For this source cohort, specialist-only was correct on 535/580 images and
+pretrained Qwen on 105/580. All Qwen strings were parser-valid; 558 predicted
+early blight. That concentration is observed, not a diagnosed hardware, prompt
+or mapping defect.
 
-Freeze before new calculations: primary **Compact cross_source, seed 20260926**
-versus retained **pretrained Qwen3-VL-4B** original-image predictions. Secondary:
-**plain DINO B, base 20260926** versus the same Qwen. No best-seed/expert search.
-LoRA may be a prespecified descriptive sensitivity, never a replacement primary;
-Qwen8B is outside this audit.
+At the declared 20% ceiling (39+38+38=115 maximum calls):
 
-Retain the complete 940 identities (842 PlantCity, 39 PlantSeg, 59 Imtiaz), ordered
-labels `early_blight,late_blight,leaf_mold`, truth, source, split, group and image
-SHA. The 580 source and 138 exposed validation retain their old roles; do not add
-the 138 to selector development. The 940 panel is retrospective/exposed, not a
-new confirmatory test.
+| Strategy | Actual calls | Corrections | Harms | Net correct change |
+|---|---:|---:|---:|---:|
+| Specialist-only | 0 | 0 | 0 | 0 |
+| Low confidence | 115 | 12 | 54 | −42 |
+| Cheap S-only benefit | 3 | 0 | 3 | −3 |
+| Full S+D+A+T benefit | 10 | 2 | 5 | −3 |
 
-Original target streams and specialist source-held files were located in the
-original inventory. Complete matched Qwen source predictions and external
-PNG/brightness/blur streams were **not established**. Qwen `source.json` is 718
-authority items, not 718 predictions. Compact's internal ten-view aggregate is
-neither ten independent images nor the app perturbation panel. This small handoff
-does not claim to bundle all audit inputs: request the authenticated small-file
-inventory through Main if absent; do not generate missing predictions.
+No realized nonzero-budget arm improved overall correctness. The full method
+avoided much of the confidence rule's harm but did not beat specialist-only;
+its equal correct count with the cheap control does not justify added complexity.
+Keep the specialist default and preserve unsuccessful policies.
 
-Admission requires complete exact sets, consistent ordered labels/truth/groups/
-digests and condition/seed/checkpoint/producer receipts. Missing, duplicate or
-conflicting rows are integrity blockers, not low accuracy. Never silently take an
-intersection. An absent secondary stream may be disclosed without discarding an
-independently complete primary panel. Specialist stream must be complete and valid
-under its producer contract. Retain every Qwen status row.
+Corrections minus harms equals final correct count minus specialist correct
+count. This is an accuracy accounting identity, not a macro-F1 formula or a new
+routing objective. Macro-F1 must be reconstructed from the complete fixed-label
+confusion matrix. Invalid/failed Qwen calls retain their status and consume cost;
+operational fallback is distinct from raw standalone scoring.
 
-No images, tensors, models, private app stores, archive extraction, large-asset
-rehashing, remote requests, GPU or installation. Reuse small authenticated files
-and existing archive-verification records only. The helper must not import inference.
+## Limits that must travel with the result
 
-### Proposed implementation/output contract
+Cached expert-training ancestry crosses selector evaluation folds, and
+historical selection was exposed. Held-selector diagnostics are not leakage-free
+nested expert-and-selector evaluation. The study emitted no bootstrap intervals;
+no significance, equivalence or powered pass follows.
 
-C first writes a bounded analysis-only plan, then generated tests before code.
-Planned **not-yet-delivered** paths are `scripts/analysis/second_opinion_feasibility.py`
-and `tests/analysis/test_second_opinion_feasibility.py`. A fresh output directory
-`outputs/analysis/second_opinion_feasibility_20261003/` holds `admission.json`,
-`paired_rows.jsonl`, `summary.json`, `report.md`, `verification.json`. Different
-existing output refuses; original inputs are never rewritten. Main must authorize
-this milestone separately; these names are not runnable commands in this handoff.
+Source/group-weighted gains differ from pooled image gains. Transformed views,
+folds and repeated policy decisions are not additional independent populations.
+Recorded component-cost replay is incomplete; missing router/read/transfer/parse
+costs are not zero, and overlapping durations cannot be added together. Fewer
+calls do not establish lower end-to-end cost or latency.
 
-Admission records exact relative path, SHA, bytes, role, producer, condition,
-checkpoint/profile, ordered labels and inherited archive receipt. Normalized rows:
-`image_id,image_sha256,group_id,source_id,split,label_id,specialist_condition,
-specialist_predicted_label,specialist_scores,vlm_condition,vlm_status,
-vlm_predicted_label`. Scores are optional for correctness cells, required for later
-score rules; never invent scores from Qwen prose. Declare feature availability as
-present/missing/incompatible/unverified, not new model results.
+The historical CUDA/BF16/SDPA Qwen recipe is not the app's separately admitted
+MPS/FP16/eager profile. A valid label string is not an accurate diagnosis. No
+healthy/OOD rejection, field validity, universal VLM conclusion or deployable
+routing improvement is claimed.
 
-### Accounting, tests and interpretation
+## What teammates should do now
 
-Four cells: both correct, Qwen-only correct (**help**), specialist-only correct
-(**harm**), both incorrect. Invalid Qwen is incorrect in its historical standalone
-score and separately counted. In a separately named operational simulation,
-attempted invalid Qwen falls back to specialist while still consuming a call.
-Do not mix raw and fallback conventions.
+1. Use the metadata-first app and inspect the selected evidence through
+   [CURRENT_STATUS.md](CURRENT_STATUS.md).
+2. Read/revise the paper with the actual human authors: verify understanding,
+   contribution attribution, citations and applicable AI-use disclosure.
+3. Develop bounded software changes with generated fixtures and the checks in
+   [SETUP.md](SETUP.md); retain the original scientific bytes.
+4. Request exact missing checkpoint/provenance files only for a separately
+   selected task. [TEAM_ASSET_SETUP.md](TEAM_ASSET_SETUP.md) describes owner and
+   publisher routes, not a complete training-input reconstruction.
 
-For routing indicator r, specialist correctness s, effective Qwen correctness v:
-`net_correct_gain = sum(r * (v - s)) = corrections - harmful_overrides`.
-This count identity is for accuracy, not macro-F1; derive macro-F1 from the whole
-confusion matrix. Report per source: accuracy, fixed-three-class macro-F1/support,
-four cells, invalid rate, help/specialist-errors, harm/specialist-correct and
-disagreement. Zero denominators are null. Pooled/equal-source summaries are
-secondary. Sparse cells, notably one Imtiaz leaf-mold example, limit precision.
+A causal study of Qwen's concentration, a new model/prompt, independent nested
+evaluation or automatic routing would need a separate frozen question, population,
+controls, failure/cost accounting, access decision and resource allowance.
+Do not manufacture a favorable result by replacing the primary pair, training
+on exposed comparisons or silently revising the historical prompt.
 
-At budgets b={0,.05,.10,.20,.40,1}, k=floor(b*N), the label-using oracle's at-most-k
-accuracy ceiling is `specialist_correct + min(k,help)`. It is unattainable and not
-a macro-F1 bound. Random exact-k expected accuracy gain is `(k/N)*(help-harm)`
-under the same declared convention. Do not select a headline budget after plotting.
-
-Generated tests cover four cells, invalid Qwen with correct/incorrect specialist,
-raw/fallback difference, zero denominator, no/all help, k=0/N, wrong labels,
-duplicate/missing/conflicting identity and malformed/nonfinite scores. Frozen
-six-row example: both-correct1/help1/harm2/both-wrong2, one invalid in each latter
-cell; specialist correct3, Qwen2, oracle4. Fallback-all correct3, corrections1,
-harmful overrides1; the invalid call on a correct specialist costs but is not harm.
-Reconstruct metrics rather than subtract rounded summaries.
-
-After focused tests, one approved saved-file audit and one Statistics review produce
-the decision packet: provenance, source consistency, headroom, feature gaps and
-smallest falsifiable next experiment. Unknown latency stays unknown; do not borrow
-CUDA timings or two-image MPS engineering timings. No fitting, threshold search or
-confirmatory significance claim on this exposed audit.
-
-## Stages 2–4 — conditional scientific protocol
-
-Candidate: two L2-regularized logistic regressions estimating help and harm; rank
-estimated-help minus estimated-harm, with no-switch always available. Select scaling
-and regularization using development groups only. This is a candidate method, not
-a new loss function or established benefit.
-
-Feature blocks available **before Qwen**: authenticated specialist maximum score,
-margin and entropy; Compact/DINO disagreement and separate score summaries;
-original/control encoding changes; brightness0.85/1.15 and fixed blur responses
-relative to PNG control; score distances and flips. No truth, eventual Qwen output,
-target-source ID, filename/path or post-call timing as router inputs. Probe changes
-do not guarantee unchanged true labels.
-
-Controls: specialist-only, Qwen-only, uniform random, low-confidence, high-entropy,
-disagreement-only, transformation-only, combined selector, block-removal ablations,
-and equally trained specialist-error/difficulty estimator. All use the same pair,
-fallback and budget rules. Include a faithful feasible literature baseline or
-narrow claims after closest-work review.
-
-Count base inference, extra DINO/views, preparation, router, Qwen cold load/generation,
-failed calls and fallback. Equal calls are not equal cost: report measured total
-wall-time frontiers as well, with frozen cold-single-image and warm-session protocols.
-Historical CUDA/BF16 quality/timing cannot stand in for the app's
-MPS/FP16/eager/384-square/greedy32 profile. Lock one profile before evaluation.
-
-Cached source-held outputs permit exploratory feasibility, not automatically unbiased
-selector training. Require actual paired Qwen source predictions; in-sample LoRA
-outputs are not unseen decisions. Source data already influenced model selection.
-Group separation must cover scaling/calibration/selector and expert fitting/selection.
-Splitting concatenated OOF rows can leak outer labels through producer models:
-unbiased outer estimates require nested/purged features excluding outer influence
-or an approved disjoint calibration panel. Neither new generation is authorized.
-Cached OOF final-development estimates must be called exploratory.
-
-Before any new test output, freeze features, exact fits, group splits, budgets,
-failure semantics, primary endpoint, practical effect threshold, numerical latency
-budget and sample-size/power limits. Proposed primary contrast: combined versus
-confidence-only net-correct gain at a development-fixed total-latency budget, with
-macro-F1 and harms alongside. Never tune these using exposed comparison outcomes
-or the new test outputs; freeze the protocol before the new test outcomes exist.
-
-Strong general-AI claims require a separately approved untouched benchmark,
-preferably non-agricultural, licenses/intake, task-appropriate specialist/labels and
-untouched test separation. A three-leaf-class model cannot classify other categories.
-Otherwise explicitly remain leaf-only. No new personal photos/human-rating study is
-required. Use paired group-cluster intervals, stratified by source where compatible;
-keep groups spanning sources intact. Seed variability differs from sampling uncertainty.
-No distribution-free guarantee or equivalence follows from nonsignificance.
-
-## Stops, paper and eventual app
-
-Broken admission → blocked evidence, not scientific failure. Zero primary help →
-no headroom for this fixed pair; do not switch seed/expert to manufacture it.
-Positive headroom → decision packet, not permission to train. Failure versus matched
-baselines or after full probe costs → retain negative/replication finding, no moving
-goalposts or default app promotion. Every later fit/call/time/storage allowance and
-cumulative budget requires a separate exact decision; no automatic rental/purchase.
-
-Paper artifacts: closest-work matrix, exposure/provenance table, fixed help/harm
-tables, cost-quality curves, matched controls/ablations, source-specific failure
-analysis and reproducibility appendix with negative results. Accurate null findings
-may support an empirical paper; publication is not promised. Students retain citation,
-attribution, disclosure and human submission responsibilities.
-
-Only after independent validation and result audit may a separately approved app
-policy trigger Qwen automatically. It must retain original answer, call decision,
-final answer, invalid/fallback and actual cost without requiring a user disease label.
-Keep current manual checks unchanged meanwhile. No new architecture sweep, inference,
-download, GPU/API spend, public service, Git operation or submission is authorized
-by this roadmap. Academic contribution is measured evidence, not a promised gain.
+Main coordinates; A owns specialists/data, B VLM/runtime and C evaluation.
+Learning to defer and routing/cascading have prior literature; the linked paper
+provides the bounded citations. This handoff adds no first-router claim, inherited
+theoretical guarantee, public release permission or immediate experimental queue.

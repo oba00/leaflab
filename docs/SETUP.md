@@ -1,5 +1,11 @@
 # Setup and bounded generated checks
 
+Updated 5 October 2026. Clone/access instructions are in [README.md](../README.md).
+Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the current delivery and checks;
+the original manifest/verification are historical, not current-tree certificates.
+Commands here are teammate instructions. This documentation refresh does not
+install dependencies, start the app, run tests or certify a fresh machine.
+
 ## Independent runtime
 
 Use an independently provisioned Python **3.11** with SQLite on a local POSIX
@@ -13,7 +19,7 @@ needed for JavaScript developer tests. Standard-library Python is sufficient
 for retained Inspector metadata; Pillow enables optional image decoding.
 
 ```bash
-cd /absolute/path/to/leaflab-team-handoff-20261003-v2
+cd /absolute/path/to/leaflab
 export LEAF_PYTHON="$(command -v python3.11)"
 test -n "$LEAF_PYTHON" && test -x "$LEAF_PYTHON"
 "$LEAF_PYTHON" --version
@@ -34,16 +40,16 @@ print('Inspector evidence authenticated: 940 rows; no model imports')
 PY
 ```
 
-These are teammate instructions, not checks performed by the documentation owner.
 If admission fails, report the error; do not rewrite hashes, substitute synthetic
 predictions or regenerate evidence. The Inspector authenticates 11 runtime files,
-3,715,313 bytes. The 21-file output allowlist also contains interpretation records.
+3,715,313 bytes in the original baseline. That delivery contained 21 selected
+output records; newer explicitly selected evidence is indexed in CURRENT_STATUS.
 
 ## Launch and expected behavior
 
 ```bash
 export LEAF_LEGACY_ROOT="$PWD"
-export LEAF_WORKSPACE="$HOME/Library/Application Support/LeafLab-team-v2"
+export LEAF_WORKSPACE="$HOME/Library/Application Support/LeafLab-team"
 bash 'apps/leaflab/Launch LeafLab.command'
 ```
 
@@ -58,7 +64,17 @@ classifier receipt are absent, so analysis is unavailable rather than silently
 substituted. **Try a sample** needs separately admitted source pixels, also absent.
 **Evidence** opens included historical metadata and saved reports without weights.
 Earlier workspaces remain visible but optional search/description/inference is not
-made ready by this package. Do not execute the native acceptance script for setup.
+made ready by this package. Do not execute native acceptance or research-run
+scripts for setup. A missing model is an expected state, not a reason to replace
+the checkpoint or change expected hashes.
+
+For later new-image inference, ask the owner for the exact selected Compact/DINO
+state, matching configuration/producer/provenance and loading instructions. Qwen
+needs its pinned base plus the relevant runtime admission; the LoRA condition
+also needs its exact adapter. A downloaded base is not the project-trained state,
+and an old machine's acceptance receipt does not certify your hardware. See
+[TEAM_ASSET_SETUP.md](TEAM_ASSET_SETUP.md) and [OPTIONAL_ASSETS.md](OPTIONAL_ASSETS.md).
+There is no turnkey training or silent CPU/device/model fallback.
 
 ## Development dependencies
 
@@ -70,6 +86,8 @@ Use an existing compatible interpreter or a separately provisioned environment:
 python3.11 -m venv .venv
 .venv/bin/python -m pip install -r requirements-dev.txt
 export LEAF_PYTHON="$PWD/.venv/bin/python"
+export LEAF_LEGACY_ROOT="$PWD"
+export LEAF_WORKSPACE="$HOME/Library/Application Support/LeafLab-team"
 ```
 
 This optional collaborator setup contacts the configured package index unless
@@ -81,7 +99,7 @@ The fake Qwen test reuses a NumPy-backed `Tensor` helper, hence the third depend
 it does not import a real Torch model. Run the complete focused generated selection:
 
 ```bash
-PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD/src" "$LEAF_PYTHON" -B -m pytest -q \
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD:$PWD/src" "$LEAF_PYTHON" -B -m pytest -q \
   tests/leaflab/test_testbench_runtime.py \
   tests/leaflab/test_testbench_qwen.py \
   tests/leaflab/test_testbench_api.py \
@@ -114,14 +132,37 @@ node --test tests/leaflab/test_testbench_view.mjs \
   tests/leaflab/test_inspector_web.mjs
 ```
 
-Main's final `VERIFICATION.json` records actual relocated results and runtime versions.
-Instructions are not a claim those checks ran on an independent fresh machine.
-Main reported this relocated Python selection **184 passed / 7.50s**, all current
-app JavaScript tests (`node --test tests/leaflab/*.mjs`) **148 passed**, and isolated
-HTTP evidence save/restart/export plus generated PNG import/preview/reopen passed.
-Missing Compact/Qwen assets refused with 503 and zero model workers; original-tree
-and private-store reads were blocked. These are attributed Main observations, not
-tests replayed by the documentation owner, model acceptance or fresh-install proof.
+The original `VERIFICATION.json` records dated relocated results and runtime
+versions, not results for today's edited checkout. Main's 3 October baseline
+reported 184 Python passes, 148 JavaScript passes and an isolated metadata/import
+workflow; missing Compact/Qwen assets refused with zero model workers. Those are
+inherited observations, not checks repeated here or fresh-install/native proof.
+Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the refresh verification and its
+optional generated research-check command. Main's
+[requirements-research.txt](../requirements-research.txt) includes the development
+pins plus SciPy 1.17.1 and scikit-learn 1.7.1; it is a direct-pin list, not a
+complete ML environment lock. Use that documented subset, not the full native
+lifecycle/asset test tree. Research checks are not part of ordinary app startup,
+and installing those packages neither downloads models nor authorizes a study.
+
+## If something is unavailable
+
+- **Private clone refused:** confirm your GitHub account has access with the
+  owner. Do not share a token or change repository visibility.
+- **Interpreter missing:** install/provision your own compatible Python 3.11;
+  set `LEAF_PYTHON` explicitly. Do not paste a maintainer's absolute interpreter path.
+- **Startup/storage refusal:** check that the checkout/workspace are real,
+  absolute local directories, the workspace is outside the repo and private, and
+  at least 15 GiB disk remains free. Preserve existing state; do not delete a store
+  or relax the quota/headroom checks to force startup.
+- **Evidence admission failure:** record the exact checked-out revision and a
+  sanitized error for the owner. Preserve accepted files; never edit their digests.
+- **No historical previews or inference:** expected without optional images or
+  authenticated model states. Evidence statistics remain the initial workflow.
+
+Do not post workspace databases, session links, credentials, runtime/operator
+receipts or personal image paths in an issue. Report OS/Python version, the
+command with private paths removed, expected behavior and focused test results.
 
 ## Portability limits
 

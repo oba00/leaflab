@@ -1,31 +1,87 @@
-# Contributing to the private handoff
+# Contributing to LeafLab
 
-This v2 folder supports upload-first Test Bench development and review of retained Inspector evidence. The earlier handoff remains an unchanged delivery. It was prepared without initializing Git. Do not treat its presence as permission to create a remote, upload, publish, or grant a project license; coordinate those steps with the maintainer.
+This is the existing private `oba00/leaflab` repository, not an instruction to
+create a new remote. Request access from the owner. Keep repository visibility
+private; invitations, public releases and license decisions remain owner-managed.
+See [Current status](CURRENT_STATUS.md) before choosing a task.
 
-## A useful development change
+## Small, reviewable changes
 
-1. Describe the user-visible problem, the affected module, and the expected behavior.
-2. Use generated fixtures for application work. Preserve the original labels, source membership, parser meanings and metric denominators.
-3. Make a focused change and run the relevant selection from [SETUP.md](SETUP.md). Add a meaningful regression when fixing behavior; documentation-only edits need suitable syntax/link checks rather than duplicated tests.
-4. Report changed paths, commands/results, limitations and evidence status. Keep synthetic test outputs distinct from measured research results.
-5. Ask the maintainer for the affected ownership review before integrating changes to scientific protocols, evidence contracts, model interfaces or persistence.
+From your own clone, start with no unresolved local work. If local changes exist,
+preserve them and resolve their ownership before updating; do not reset or clean
+them away.
 
-The original project routes scientific/data changes through Member A, VLM/runtime changes through Member B, and evaluation/reproducibility changes through Member C, with Main coordinating integration. Preserve attribution and record who implemented, reviewed and integrated a contribution. Human students remain responsible for understanding and defending submitted work.
+```bash
+git status --short
+git pull --ff-only
+git switch -c docs/my-change
+```
 
-The staged second-opinion study in [RESEARCH_PLAN.md](RESEARCH_PLAN.md) is a roadmap, not permission to train a router or run the native acceptance harness. Model acquisition, inference allowances and new data remain separately gated.
+Choose a descriptive branch name for your task. Then:
 
-## Preserve accepted bytes
+1. Describe the problem, affected paths and expected behavior in an issue or
+   pull-request description. For behavior changes, add a generated regression.
+2. Make the smallest change in your owned area. Preserve frozen labels, parsers,
+   sample/group membership, prediction bytes and metric denominators.
+3. Run the relevant commands in [SETUP.md](SETUP.md). Use focused generated tests
+   while developing; run one proportional affected selection when stable.
+   Documentation-only edits need link/shell-syntax checks, not model tests.
+4. Inspect and stage **explicit paths**, for example:
 
-Scientific JSON/JSONL, original prediction streams and provenance-bound producer source are immutable inputs to accepted comparisons. Do not reformat them, normalize line endings, redact paths, regenerate IDs or update digests to make a check pass. Several optional model loaders bind producer source bytes as well as checkpoint bytes. Propose a separately versioned experiment or data contract when a scientific change is required.
+```bash
+git diff --check
+git diff -- docs/SETUP.md
+git add docs/SETUP.md
+git diff --cached --stat
+git diff --cached
+git commit -m "docs: clarify teammate setup"
+git push -u origin HEAD
+```
 
-The root `.gitattributes` disables automatic text conversion by default to protect copied bytes. New handoff Markdown and development requirements use LF. `.gitignore` excludes local environments, private stores, credentials, caches, weights, images and bulk outputs; its explicit small-output exceptions are an allowlist. Ignore rules are an accident-prevention aid, not a secret scanner or a redistribution license. Do not force-add ignored material or broaden `outputs/` to solve a local convenience issue.
+Open a pull request against `main`. Replace the example path/message with your
+actual change; do not use blanket staging or force-push. Report exact changed
+files, commands/results, synthetic versus real evidence, assumptions and remaining
+limits. Do not claim checks you have not run.
 
-Retain the supplied `HANDOFF_MANIFEST.json` as the delivery baseline. Subsequent authorized code edits may change their own source hashes; that does not authorize altering frozen scientific artifacts or claiming the original manifest still describes a changed checkout.
+Main/maintainer coordinates integration. Data/specialist changes go to Member A,
+VLM/prompt/runtime changes to Member B, and metrics/provenance/reproducibility to
+Member C. Scientific-contract or runtime changes need the affected owner review;
+ordinary typo fixes do not require another research review. Preserve who
+implemented, reviewed and integrated the work.
 
-## Local state and evidence
+## Protect evidence and private state
 
-Use your own workspace outside this folder. Do not commit application databases, WAL/SHM files, backups, session URLs, tokens, private images or dependency environments. Do not copy a running SQLite store. Approved saved-report transfer uses the application's verified backup/restore into a fresh workspace, with a separate review of its contents.
+Accepted JSON/JSONL, prediction streams and provenance-bound producer source are
+scientific inputs, not formatting targets. Do not normalize, redact, regenerate
+IDs, modify expected hashes or silently substitute a different checkpoint to pass
+a check. Propose a separately versioned contract when a scientific change is
+needed. Historical links can refer to omitted owner-held records.
 
-The two included comparison Markdown reports are historical evidence summaries. Links to omitted original archives or records are historical references, not a promise that every linked file ships here. Catalog entries likewise describe optional retained assets. Missing assets should be reported honestly rather than substituted with a different checkpoint or image set.
+Keep `HANDOFF_MANIFEST.json` and `VERIFICATION.json` as the unchanged 3 October
+delivery baseline. Later commits have their own verification scope in
+[CURRENT_STATUS.md](CURRENT_STATUS.md); the old receipts do not certify new bytes.
 
-No broad cleanup, inference, training, download, provider call or spending is needed for ordinary Test Bench/Inspector development. Optional resource or access decisions remain explicit team decisions. There is no claim here that private GitHub access clears dataset, model, third-party source or institutional requirements.
+Use a private app workspace outside the checkout. Never commit databases,
+WAL/SHM files, session URLs/tokens, credentials, active run authority, native
+runtime receipts, operator/rental records, private images, model weights,
+environments or bulk archives. Do not copy a running SQLite store. Any approved
+saved-report backup transfer needs its own content review.
+
+`.gitignore` is an accident-prevention aid, not a privacy scanner or rights grant.
+Do not force-add ignored files or broaden the small-output allowlist for
+convenience. `.gitattributes` protects scientific bytes against automatic
+conversion; use LF for new documentation.
+
+## Research and optional execution
+
+The 5 October source study is complete and negative for net routing benefit.
+[RESEARCH_PLAN.md](RESEARCH_PLAN.md) records that outcome and future gates; it is
+not a training or rental queue. Do not retune prompts, select a new winner or
+enable automatic overrides from the observed results.
+
+UI/evidence work needs no paid service or model run. Optional inference needs
+the owner's exact states, configuration, provenance and runtime admission.
+Training, model/data acquisition, new experiments, paid resources and public
+submission remain separate explicit decisions. Private access does not waive
+dataset/model terms or academic obligations. AI role labels are not proof of
+human authorship; students must understand, revise, attribute and defend their work.

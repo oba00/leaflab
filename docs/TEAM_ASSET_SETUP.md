@@ -7,6 +7,24 @@ experiment outputs when you need them. Download public base models and source
 datasets directly from their original publishers. Keep both outside Git.**
 You do not need either category to view the bundled Evidence comparison.
 
+### Minimal transfers — owner instruction, 5 October 2026
+
+Before any download, inventory the files already retained locally and identify
+the exact missing files needed for the next task. Reuse original datasets,
+pinned bases, source packages and verified historical results. Do not download
+whole rental directories or duplicate an old archive for each new run.
+
+For rental closeout, transfer only the new selected states/adapters (when the
+study produced them and they are needed), predictions/metrics or honest partial
+failure evidence, and the small configuration, provenance, environment and
+verification records needed to reproduce or diagnose that run. Exclude
+re-downloadable bases, duplicate datasets, virtual environments, caches,
+temporary files and verbose logs. Preserve necessary originals already on the
+owner's laptop; do not delete them merely because another copy is downloadable.
+Check incoming bytes and free space first, copy once resumably, and verify once.
+The 15 GiB reserve remains the default; the 8.1 MB exception on 5 October was
+specific to that blocked backup, not a standing reduction.
+
 ## Choose what you need
 
 | Your task | What to obtain |

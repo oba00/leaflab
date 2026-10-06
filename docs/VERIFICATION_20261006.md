@@ -73,3 +73,18 @@ Teammates can develop and browse included evidence without model assets. New
 description/classification needs the separately documented exact assets and
 device checks. Human clone/start/usability and academic submission review remain
 human work, not implied by these automated checks.
+
+## Description reliability corrections
+
+Navigation now keeps polling an active description when an older saved attempt
+is displayed across page re-entry. Finish current, then stop now preserves a
+cleanly finished description or its specific error instead of forcing an
+interruption. Cancellation, timeouts and worker-reaping safeguards remain in
+place; earlier interrupted records are not rewritten.
+
+The four source/test changes passed independent combined review with no
+findings. Fresh checks in this private checkout passed 103 selected Python
+tests and 94 JavaScript tests, covering description lifecycle, records, API,
+backup, server and neighboring app flows. These generated regression tests
+exercise control flow, not native model quality. No model, dataset, private
+workspace, dependency or scientific result was added or changed.

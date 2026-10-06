@@ -88,3 +88,20 @@ tests and 94 JavaScript tests, covering description lifecycle, records, API,
 backup, server and neighboring app flows. These generated regression tests
 exercise control flow, not native model quality. No model, dataset, private
 workspace, dependency or scientific result was added or changed.
+
+## Leaf comparison graceful shutdown
+
+The analogous Leaf comparison correction preserves the normal final status
+when Finish current, then stop waits for a worker to exit: completed,
+completed with errors, cancelled, or interrupted according to its actual
+records and exit. Committed predictions remain intact. A live worker still
+holds its slot and storage reservation until reaped; cancel-mode behavior and
+past records are unchanged.
+
+The two-file source/test patch passed independent combined review without
+findings. Fourteen new generated cases cover both shutdown timings, success,
+row errors, crashes, incomplete work, cancellation and stubborn workers.
+Fresh verification in this checkout passed 146 selected Python tests across
+testbench lifecycle/records/API/exports/backup, Description lifecycle/API and
+jobs/server/launcher. Verification is limited to software control flow, not
+new model inference.

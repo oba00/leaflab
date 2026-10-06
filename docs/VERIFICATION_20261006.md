@@ -31,6 +31,21 @@ teammate installation. No dependency install, asset download, model load,
 native acceptance, GPU/provider action or empirical result recalculation.
 Generated/fake tests are not real-image quality or fresh-device certification.
 
+## Startup without optional packages
+
+A further isolated check used the same Python 3.11.15 executable with `-S -B`
+and only this checkout's `src` on `PYTHONPATH`. Torch, Transformers, Pillow,
+NumPy and pytest were unavailable. The app CLI help exited successfully;
+Research comparisons and all four source studies were available, and Inspector
+returned 940 rows. An owned temporary loopback server passed authentication and
+all 30 static routes. Description readiness reported `missing_dependencies`
+with `can_describe: false`; no model worker was created. The temporary server
+and workspace were closed afterward, without touching the owner's live app.
+
+This supports model-free browsing as documented in [SETUP](SETUP.md). It does
+not certify a fresh OS installation, another device, image import without
+Pillow, or real model inference. No extra packages or assets were downloaded.
+
 ## Payload and provenance gate
 
 39 accepted source/test files are exact copies, including the generated test's

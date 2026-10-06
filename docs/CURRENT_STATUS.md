@@ -1,14 +1,16 @@
-# Current team handoff — 5 October 2026
+# Current team handoff — 6 October 2026
 
 This is the small private collaboration repository, not a copy of the owner's
 whole research workspace. Start with [README](../README.md) and [SETUP](SETUP.md).
-The [refresh verification](VERIFICATION_20261005.md) records the actual checks
+The [latest app verification](VERIFICATION_20261006.md) records the actual checks
 and separates them from the older baseline receipts.
 
 ## What teammates can do now
 
 | Task | Included / required |
 |---|---|
+| Read all retained model comparisons, runtime and development studies | Research: 15 conditions × 3 separate dataset panels, small bundled evidence; no model run |
+| Describe an ordinary photo | Upload/preview/history code included; new text generation requires pinned Qwen base and compatible local Mac runtime, not bundled |
 | Inspect model changes, save/reopen reports, export HTML/CSV/JSON | Included 940-row historical comparison; no weights or GPU needed; previews omitted |
 | Work on the browser UI, persistence, APIs and tests | App source plus generated fixtures; use your own local workspace |
 | Import and preview a new image | Pillow and your image; this alone does not classify it |
@@ -17,9 +19,11 @@ and separates them from the older baseline receipts.
 | Develop second-opinion research code without a GPU | Retained implementation and generated tests below; no real study is run |
 | Reproduce or fine-tune models | Source is included, but ask the owner for exact preparation/checkpoint/provenance inputs and agree a separate bounded run; not turnkey |
 
-App source is unchanged from the accepted 3 October handoff. The October 5
-addition shares already completed research implementation, tests and selected
-results; it does not enable a new app router or download any assets.
+The October 6 refresh adds the accepted upload-first Describe image and read-only
+Research pages. [Describe image](IMAGE_DESCRIPTIONS.md) remains distinct from
+Leaf comparison and [Research](RESEARCH_VIEW.md). No app router was promoted;
+opening the app does not download assets or run a model. The October 5 research
+implementation, paper and selected results remain unchanged.
 
 ## Latest scientific result
 
@@ -74,7 +78,9 @@ context, not a claim that the recorded study remains unfinished.
 
 Datasets/images, pretrained weights, trained checkpoints/adapters, raw result
 archives, virtual environments, caches, private SQLite stores, sessions,
-credentials and rental/operator state remain outside Git. Obtain publicly
+credentials and active rental/operator state remain outside Git. Only selected
+historical completion facts appear in explicitly labeled display projections;
+see [Research evidence packaging](RESEARCH_EVIDENCE.md). Obtain publicly
 downloadable assets using [TEAM_ASSET_SETUP](TEAM_ASSET_SETUP.md); request only
 the necessary project-specific artifacts from the owner. A private repository
 does not itself grant dataset/model redistribution rights.

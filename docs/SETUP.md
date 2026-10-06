@@ -1,6 +1,6 @@
 # Setup and bounded generated checks
 
-Updated 5 October 2026. Clone/access instructions are in [README.md](../README.md).
+Updated 6 October 2026. Clone/access instructions are in [README.md](../README.md).
 Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the current delivery and checks;
 the original manifest/verification are historical, not current-tree certificates.
 Commands here are teammate instructions. This documentation refresh does not
@@ -16,7 +16,8 @@ outside this folder (0700, unchanged 2 GiB quota and 15 GiB free-disk floor).
 
 The browser UI has no npm build or downloaded frontend dependency. Node is only
 needed for JavaScript developer tests. Standard-library Python is sufficient
-for retained Inspector metadata; Pillow enables optional image decoding.
+for the read-only Research view and retained Inspector metadata; Pillow enables
+optional image decoding. Neither metadata workflow needs model weights.
 
 ```bash
 cd /absolute/path/to/leaflab
@@ -31,19 +32,30 @@ bash -n 'apps/leaflab/Launch LeafLab.command'
 from pathlib import Path
 import sys
 from leaflab.inspector.evidence import PairEvidence
+from leaflab.research.snapshot import build_research_snapshot
+research = build_research_snapshot(Path.cwd())
+assert research['read_only'] is True
+assert research['comparison']['status'] == 'available', research['comparison']['reason_code']
+panels = research['comparison']['data']['datasets']
+assert [(p['dataset_id'], p['n_images'], len(p['rows'])) for p in panels] == [
+    ('plantcity', 842, 15), ('plantseg', 39, 15), ('imtiaz', 59, 15)]
+for name, section in research['source_studies'].items():
+    print('Source study:', name, section['status'], section['reason_code'])
 snapshot = PairEvidence(Path.cwd()).snapshot()
 assert len(snapshot['rows']) == 940
 assert [(s['source_id'], s['count']) for s in snapshot['sources']] == [
     ('plantcity', 842), ('plantseg', 39), ('imtiaz', 59)]
 assert not {'torch', 'transformers', 'numpy', 'PIL', 'open_clip'} & set(sys.modules)
-print('Inspector evidence authenticated: 940 rows; no model imports')
+print('Research: 15 conditions x 3 datasets; Inspector: 940 rows; no model imports')
 PY
 ```
 
 If admission fails, report the error; do not rewrite hashes, substitute synthetic
-predictions or regenerate evidence. The Inspector authenticates 11 runtime files,
-3,715,313 bytes in the original baseline. That delivery contained 21 selected
-output records; newer explicitly selected evidence is indexed in CURRENT_STATUS.
+predictions or regenerate evidence. A missing or invalid source-study record
+is shown as unavailable, not replaced with a fabricated result. This check is
+not model readiness, a complete app test or native-device acceptance. Current
+selected evidence and verification are indexed in CURRENT_STATUS; the original
+handoff receipts remain historical.
 
 ## Launch and expected behavior
 
@@ -58,17 +70,33 @@ loopback session and owns its app instance; never share tokens/session URLs. Do 
 copy another user's SQLite/WAL/instance files. The retained AppleScript's historical
 runtime is not a portable compiled application. No `LeafLab.app` is supplied.
 
-**Check images** is the default page. With Pillow, own uploads can be imported and
-previewed; these operations are model-free. Both specialist assets and Qwen's new
-classifier receipt are absent, so analysis is unavailable rather than silently
-substituted. **Try a sample** needs separately admitted source pixels, also absent.
-**Evidence** opens included historical metadata and saved reports without weights.
-Earlier workspaces remain visible but optional search/description/inference is not
-made ready by this package. Do not execute native acceptance or research-run
-scripts for setup. A missing model is an expected state, not a reason to replace
-the checkpoint or change expected hashes.
+**Describe image** is the default page. With Pillow, import one ordinary JPEG,
+PNG or WebP (at most 8 MiB and 20 megapixels); export HEIC to a supported format
+first. Import and preview do not invoke a model. Clicking **Describe** requests
+real local generation and requires the exact pinned pretrained
+`Qwen/Qwen3-VL-4B-Instruct` snapshot plus its compatible runtime/provenance and
+current device admission. The supported description path is Apple Silicon
+macOS MPS/FP16; this package does not certify another device. Descriptions do not
+require the leaf LoRA adapter or research datasets. They can be wrong and are
+not disease identification, diagnosis or treatment advice. Saved description
+history can be read without rerunning inference; personal history is not bundled.
 
-For later new-image inference, ask the owner for the exact selected Compact/DINO
+**Research** needs no model: it displays 15 conditions across PlantCity, PlantSeg
+and Imtiaz, selected checkpoint/runtime evidence, and source-study negatives and
+second-opinion findings. **Inspect Qwen4B changes** within Research opens the
+separate retained 940-case pair; it is not a per-case inspector for all 15
+conditions. Saved reports and missing historical previews do not trigger
+inference. See [RESEARCH_VIEW.md](RESEARCH_VIEW.md) for metric/population limits.
+
+**Leaf comparison** is a separate new-image classification workflow, not a
+description mode or a reliable healthy/unknown screening test. It needs its own
+exact selected model states and runtime admission. **Try a sample** additionally
+needs separately admitted source pixels. Missing assets refuse execution rather
+than silently substitute a model. Do not execute native acceptance or
+research-run scripts merely to browse the app; do not replace checkpoints or
+change expected hashes to force readiness.
+
+For later new-image classification, ask the owner for the exact selected Compact/DINO
 state, matching configuration/producer/provenance and loading instructions. Qwen
 needs its pinned base plus the relevant runtime admission; the LoRA condition
 also needs its exact adapter. A downloaded base is not the project-trained state,
@@ -95,8 +123,8 @@ offline wheels are supplied independently. It is not an automatic installer or
 authorization to download models. These direct pins are not a complete historical
 ML environment lock. Torch/Transformers are unnecessary for the commands below.
 
-The fake Qwen test reuses a NumPy-backed `Tensor` helper, hence the third dependency;
-it does not import a real Torch model. Run the complete focused generated selection:
+The fake Qwen tests reuse a NumPy-backed `Tensor` helper, hence the third dependency;
+they do not load a real Torch model. This is the focused generated app selection:
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD:$PWD/src" "$LEAF_PYTHON" -B -m pytest -q \
@@ -113,6 +141,14 @@ PYTHONDONTWRITEBYTECODE=1 PYTHONPATH="$PWD:$PWD/src" "$LEAF_PYTHON" -B -m pytest
   tests/leaflab/test_inspector_exports.py \
   tests/leaflab/test_inspector_previews.py \
   tests/leaflab/test_inspector_api.py \
+  tests/leaflab/test_descriptions_runtime.py \
+  tests/leaflab/test_descriptions_records.py \
+  tests/leaflab/test_descriptions_lifecycle.py \
+  tests/leaflab/test_descriptions_api.py \
+  tests/leaflab/test_descriptions_backup.py \
+  tests/leaflab/test_upload_description_acceptance.py \
+  tests/leaflab/test_research_snapshot.py \
+  tests/leaflab/test_research_api.py \
   -p no:cacheprovider
 ```
 
@@ -129,20 +165,23 @@ Use a Node release supporting built-in `node:test`; no npm packages are required
 ```bash
 node --test tests/leaflab/test_testbench_view.mjs \
   tests/leaflab/test_testbench_controller.mjs \
-  tests/leaflab/test_inspector_web.mjs
+  tests/leaflab/test_inspector_web.mjs \
+  tests/leaflab/test_descriptions_view.mjs \
+  tests/leaflab/test_descriptions_controller.mjs \
+  tests/leaflab/test_research_view.mjs \
+  tests/leaflab/test_research_controller.mjs
 ```
 
 The original `VERIFICATION.json` records dated relocated results and runtime
-versions, not results for today's edited checkout. Main's 3 October baseline
-reported 184 Python passes, 148 JavaScript passes and an isolated metadata/import
-workflow; missing Compact/Qwen assets refused with zero model workers. Those are
-inherited observations, not checks repeated here or fresh-install/native proof.
-Use [CURRENT_STATUS.md](CURRENT_STATUS.md) for the refresh verification and its
-optional generated research-check command. Main's
+versions, not results for today's edited checkout. No pass count or fresh-machine
+certificate is inferred from that historical receipt. Use
+[CURRENT_STATUS.md](CURRENT_STATUS.md) for Main's current verification and
+its optional generated research-check command. Main's
 [requirements-research.txt](../requirements-research.txt) includes the development
 pins plus SciPy 1.17.1 and scikit-learn 1.7.1; it is a direct-pin list, not a
 complete ML environment lock. Use that documented subset, not the full native
-lifecycle/asset test tree. Research checks are not part of ordinary app startup,
+lifecycle/asset test tree. These research-producer development checks are not
+needed for the read-only Research page or ordinary app startup,
 and installing those packages neither downloads models nor authorizes a study.
 
 ## If something is unavailable
@@ -155,10 +194,12 @@ and installing those packages neither downloads models nor authorizes a study.
   absolute local directories, the workspace is outside the repo and private, and
   at least 15 GiB disk remains free. Preserve existing state; do not delete a store
   or relax the quota/headroom checks to force startup.
-- **Evidence admission failure:** record the exact checked-out revision and a
-  sanitized error for the owner. Preserve accepted files; never edit their digests.
+- **Research/Inspector evidence admission failure:** record the exact checked-out
+  revision and a sanitized error for the owner. Preserve accepted files; never
+  edit their digests.
 - **No historical previews or inference:** expected without optional images or
-  authenticated model states. Evidence statistics remain the initial workflow.
+  authenticated model states. Read-only Research remains the initial model-free
+  workflow.
 
 Do not post workspace databases, session links, credentials, runtime/operator
 receipts or personal image paths in an issue. Report OS/Python version, the

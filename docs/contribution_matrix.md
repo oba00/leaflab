@@ -1,6 +1,6 @@
 # Contribution Matrix
 
-**26 October — A-087 existing-team progress, not final publication.** The [A-087 plan](superpowers/plans/2026-10-26-team-demo-git-handoff.md) retains A/B’s portability work; Main reports a real reverse-DNS startup defect, one RED then two passing loopback regressions, actual launch/reopen/shutdown and 414 passing relevant checks without increasing the deadline. C’s code review has no findings but staged-scope acceptance remains pending; Main alone publishes and Coordinator records attributed evidence, not invented student or scientific results.
+**26 October — A-087 bounded delivery contribution DONE.** The [publication receipt](TEAM_DEMO_PUBLICATION.json) credits existing A/B’s portability work, Main’s clean integration/DNS fix/guarded publication/actual remote readback, C’s internal ACCEPT C0/I0/M1 and Coordinator’s six-record reconciliation. AI-role attribution, disclosed preserved receipt/license whitespace and the non-blocking Minor remain explicit; no student authorship, human acceptance or new scientific result is invented.
 
 **26 October — A-086 contribution milestone DONE.** [Main’s final handoff](../outputs/advanced_polish/20261026/final-handoff.md) credits A’s teaching/Lens/adaptive, B’s Retry/Trace, Main’s shared polish/integration/actual browser handback, C/P’s final bounded ACCEPT C0/I0/M0 and Coordinator’s six-record closure. Accurate AI-role attribution remains distinct from student authorship and human/scientific approval.
 

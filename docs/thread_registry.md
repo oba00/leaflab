@@ -1,6 +1,6 @@
 # Persistent Thread Registry
 
-**26 October — A-087 same-owner route ACTIVE; publication pending.** The [A-087 plan](superpowers/plans/2026-10-26-team-demo-git-handoff.md) keeps Main on clean publisher/browser space4 and private release/guarded Git, C on the existing final scope/security review, and Coordinator on compact records. No replacement, extra dispatch or completed-publication claim is created; old user services/results remain protected and final receipts must precede closure.
+**26 October — A-087 source/teammate-delivery milestone DONE.** The [publication receipt](TEAM_DEMO_PUBLICATION.json) closes Main’s private code/release/readback and C’s existing bounded review; QA is finished and prior user runtimes remain untouched. Main retains only final metadata publication and custody-checked publisher cleanup; Coordinator freezes with no new owner wake, dispatch, assignment or operational replay.
 
 **26 October — A-086 DONE; existing-team closeout frozen.** [Main’s final handoff](../outputs/advanced_polish/20261026/final-handoff.md) integrates final C/P ACCEPT C0/I0/M0 and space3 finish resolved exactly once, keeping Tomato-first p1 with zero later Page actions and old user workspaces untouched. Main retains human-facing delivery; no new assignment, owner wake, review cycle, runtime/browser or model/provider action is queued by Coordinator.
 

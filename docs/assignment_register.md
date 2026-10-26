@@ -1,6 +1,6 @@
 # Assignment Register
 
-**26 October — A-087 ACTIVE: clean publisher verified; publication pending.** Main’s 26 October progress packet under the [A-087 plan](superpowers/plans/2026-10-26-team-demo-git-handoff.md) reports 774 frontend passes and 414 relevant backend/study/catalog/storage passes, plus clean setup/build, exact private-evidence installation and wheel checks. Remaining browser flow, C’s staged-scope review, private upload and guarded staging/commit/push are not yet complete; A-086 remains prior verified history.
+**26 October — A-087 DONE: private source/teammate-delivery milestone.** Main’s [publication receipt](TEAM_DEMO_PUBLICATION.json) verifies existing private oba00/leaflab main and release tag at code e35e2eddbf42e151d57338178c28709188fd1750, plus the actual release download and all 76 payloads. Clean 774 frontend/414 scoped backend passes, closed QA and C internal ACCEPT C0/I0/M1 support this bounded handoff, not human/scientific approval; Main’s small metadata publication and unused-publisher cleanup remain administrative follow-through.
 
 **26 October — A-086 DONE: bounded advanced-polish implementation/browser milestone.** [Main’s final handoff](../outputs/advanced_polish/20261026/final-handoff.md) records 764/764 frontend/typecheck, 42/42 saved-static passes, final C/P ACCEPT C0/I0/M0 and space3 finished exactly once with Tomato-first p1 retained and no later Page actions. This closes the same assignment, not scientific/human/native/projector acceptance; earlier history and future recognition-evaluation limits remain.
 

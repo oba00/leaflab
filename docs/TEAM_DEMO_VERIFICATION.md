@@ -173,3 +173,16 @@ passed with normal hooks and exact paths, no force-add/hook override. The code,
 report and private delivery checks are distinct from the later push receipt.
 
 Next: teammates follow [TEAM_DEMO.md](TEAM_DEMO.md), not the historical default.
+
+## Publication closed — actual remote readback
+
+The code was normally committed as
+`e35e2eddbf42e151d57338178c28709188fd1750` and fast-forward pushed to existing
+private `oba00/leaflab` main. Git and the GitHub API independently returned that
+commit. The private release was created once at that code commit; its tag and
+single named asset were independently checked. One in-memory remote download
+matched11,709,350 bytes and the declared archive SHA; all76 member byte counts/
+SHA values,15 strict JSON files and46 JSONL rows passed. No second local ZIP
+or expanded readback tree was created. Publication receipt:
+[TEAM_DEMO_PUBLICATION.json](TEAM_DEMO_PUBLICATION.json). Later metadata-only
+record commits do not change that tested code or its release asset.

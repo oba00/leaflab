@@ -1,6 +1,6 @@
 # Next Actions
 
-**26 October — A-087 publication gates remain open.** Per the [A-087 plan](superpowers/plans/2026-10-26-team-demo-git-handoff.md), Main finishes the remaining clean browser flow and C’s final staged-scope review, then private release upload, storage-guarded exact staging/normal commit/push and remote verification. Coordinator awaits actual publication receipts without tests, browser, Git, upload, custody replay or another review cycle.
+**26 October — A-087 teammate-delivery gates satisfied.** The [publication receipt](TEAM_DEMO_PUBLICATION.json) closes remote code/tag and actual private-asset readback; Main alone has the small final metadata commit/guarded push verification and custody-checked unused-publisher cleanup remaining. Team follows [TEAM_DEMO](TEAM_DEMO.md); no new assignment, test/review loop, model/training/provider action or user-runtime change is queued by Coordinator.
 
 **26 October — A-086 DONE; review and browser-finish actions satisfied.** [Main’s final handoff](../outputs/advanced_polish/20261026/final-handoff.md) hands the retained Tomato-first preview through Main to human inspection/rehearsal and paper/submission review. No internal A-086 action or automatic training is pending; future recognition improvement requires a separate justified data/model/evaluation decision.
 

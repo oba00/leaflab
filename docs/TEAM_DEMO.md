@@ -1,10 +1,17 @@
 # Run and test the current LeafLab demo
 
-This is the current **Claim Test / advanced instrument** demo, not the older
+This is the current **comparison-first Claim Test** demo, not the older
 upload-first home. Tomato opens first; Flowers is a separate teaching study.
 The same saved results, exact inputs, graphs, tables, receipts and exports work
 without a GPU or model download. Selecting a crop/background replays saved
 evidence; it does not improve the recognizer or run new inference.
+
+The 27 October update makes three comparisons the presentation path: **two
+systems / one Tomato photograph → original / saved crop → ordinary /
+view-matched Flowers teaching**. Large forest comparison stages, teal/lilac
+operands and linked graph/table selection share the existing Flowers theme.
+See [the comparison delivery and limits](TEAM_DEMO_COMPARISON_20261027.md).
+Use the same evidence sidecar below; no additional model or dataset is needed.
 
 The Flowers adaptive page now includes a saved-run workbench: inspect all 12
 R/A/N/C endpoints, switch score/seed, compare with same-seed Random, or click a
@@ -143,9 +150,13 @@ manual server with Ctrl+C after preserving any new live result you need.
 
 ## 5. Check the same saved-results flow
 
-1. Tomato opens first. Compare E01 and E02, switch the three recorded E02 regions
-   and the full-frame control. Predict first is optional. No crop-truth/cure is
-   implied; E01's failed late-blight recognition remains a failure.
+1. Tomato opens with “Two approaches. One photograph.” Switch E01/E02 to change
+   the authentic photo, both answers and the reference together. Inspect the
+   two historical input pipelines or export their receipt. Qwen has no supplied
+   confidence vector. “Try a crop” enters a separate native saved comparison
+   with its own full-original baseline, not the historical Compact score.
+   Switch the recorded regions/full-frame control. Predict first is optional.
+   No crop-truth/cure is implied; E01's late-blight failure remains a failure.
 2. Explain shows ten authentic captures and three aggregate branches. Capture8
    changes selected pixels/geometry, not the nine saved score values. Trace is
    one short cancellable pixel copy; reduced motion keeps facts static. Hover
@@ -157,9 +168,13 @@ manual server with Ctrl+C after preserving any new live result you need.
    wrong. Commit a group, hover another, then inspect exactly its matching rows.
    Full identifiers, filters and exports must agree; missing originals stay
    unavailable rather than borrowing a neighbor.
-5. Flowers fixed teaching uses6,149 official-test photos and three fitted seeds.
-   Follow the B−A gain into a regression, related `c-b:17:4`, source and exact
-   return. An all-seed B−A regression export contains417 records, not25 displayed.
+5. Flowers fixed teaching opens with “Same student. Different teaching.” It uses
+   6,149 official-test photos and three fitted seeds. Hover previews a fitted-seed
+   pair; click/Enter/Space pins its matching exact row without changing either
+   mean or the paired interval. Follow the balanced correction/regression,
+   related `c-b:17:4`, source and exact return. The two official-test originals
+   are not attached: record-only placeholders are deliberate, not substitutes.
+   An all-seed B−A regression export contains417 records, not25 displayed.
 6. The Comparison Lens shows the **same** C−D interval on two labelled scales.
    Zero is crossed: pairing-specific benefit is unresolved, not equivalent.
 7. Adaptive has four overall Not met decisions. The Additive selection subcheck

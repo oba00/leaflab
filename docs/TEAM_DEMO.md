@@ -6,6 +6,14 @@ The same saved results, exact inputs, graphs, tables, receipts and exports work
 without a GPU or model download. Selecting a crop/background replays saved
 evidence; it does not improve the recognizer or run new inference.
 
+The Flowers adaptive page now includes a saved-run workbench: inspect all 12
+R/A/N/C endpoints, switch score/seed, compare with same-seed Random, or click a
+plotted run to pin its exact pair. URL choices survive the study receipt and Back.
+The original four negative requirements remain separate. The linked
+[measurement diagnosis](research/ADAPTIVE_MEASUREMENT_DIAGNOSIS_20261026.md)
+explains why near-zero qualifying feedback checks are not near-zero recognition.
+This feature uses the same evidence sidecar below; no new assets or ML setup.
+
 Use the existing private repository: <https://github.com/oba00/leaflab>.
 Private-repository membership is required for both code and saved-evidence
 download. Do not make the evidence public or redistribute photographs without

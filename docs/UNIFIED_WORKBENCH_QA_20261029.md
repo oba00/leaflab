@@ -5,9 +5,11 @@
 Entry: <http://127.0.0.1:55374/presenter/>. Tomato opens first. The existing
 Flowers theme and image workbench now connect the retained tools in one product.
 This is an additive integration, not a new design, research result or model.
-Source is uncommitted. No PPT, training, inference, provider or Git publication
-action was taken. The older demos, canonical assets and user browser work were
-not overwritten, navigated or restarted.
+The integration was verified before publication; the subsequent user-authorized
+[source push and private saved-asset release](UNIFIED_WORKBENCH_PUBLICATION_20261029.md)
+are now recorded separately. No PPT, training, inference or provider action was
+taken. The older demos, canonical assets and user browser work were not
+overwritten, navigated or restarted. [Teammate setup](UNIFIED_WORKBENCH_TEAM.md).
 
 | Workspace | Connected capabilities |
 | --- | --- |

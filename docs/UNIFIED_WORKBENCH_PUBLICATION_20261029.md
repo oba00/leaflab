@@ -54,10 +54,21 @@ Contact's source-bound research APIs. Both downloads are private team assets,
 not permission to redistribute photographs publicly. No model, environment,
 private runtime state or complete dataset is included.
 
-The asset tag and GitHub branch commit identify the actual published source.
-Until those are present on GitHub, this document is preparation evidence, not a
-successful-push receipt. Main must verify the remote commit and uploaded asset
-digest after publication and report the result to the user.
+## Verified publication
+
+At 13:42–13:43 UTC, GitHub confirmed source commit
+`96253101de856b7a461523aa27699b61918db96b` on the review branch and as the release
+target. The uploaded asset is complete, with size 20,253,258 and GitHub's digest
+`sha256:203d18c26189bcff2910a145af8102e636eff293b711d192009a04593e314401`,
+matching the locally verified archive. Remote `main` remains at the baseline;
+the team's separate PR was not merged or modified. A later documentation-only
+commit records this readback without changing the released UI or archive bytes.
+
+- [Review branch](https://github.com/oba00/leaflab/tree/codex/team-demo-2026-10-26)
+- [Private saved-demo download](https://github.com/oba00/leaflab/releases/tag/unified-demo-2026-10-29)
+
+The redundant local upload ZIP can be removed after this verification; the
+canonical useful assets and current running preview must remain untouched.
 
 ## Handoff
 

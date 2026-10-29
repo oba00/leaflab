@@ -1,7 +1,27 @@
 # Run and test the current LeafLab demo
 
-This is the current **Claim Test / advanced instrument** demo, not the older
-upload-first home. Tomato opens first; Flowers is a separate teaching study.
+**29 October: start with the [unified workbench setup](UNIFIED_WORKBENCH_TEAM.md).**
+The current review branch is `codex/team-demo-2026-10-26`; it connects Tomato,
+Flowers, Pull apart and the retained research tools at `/presenter/`.
+Use the private saved-evidence downloads, not the owner's local preview URL.
+No model download, new training or GPU is needed for this saved-results demo.
+The new source and asset download are separate from the 26 October release.
+
+The unified review server intentionally refuses native inference. Actual earlier
+CPU runs are documented in [the native presenter QA](PRESENTER_LIVE_QA_20261029.md),
+but their old localhost ports are not teammate services. The optional native
+integration requires separately admitted weights/runtime and is not enabled by
+the review setup. Failed native work never becomes a saved result implicitly.
+
+The sections below retain the existing Contact setup and evidence installer.
+Follow the unified guide for the **current entry and full connected flow**.
+Field Guide and the older tools remain available; this is not a replacement of
+previous results. [Current browser verification](UNIFIED_WORKBENCH_QA_20261029.md)
+records tested behavior and its remaining limits.
+
+The existing **Claim Test / advanced instrument** remains reachable at explicit
+old URLs, including `#/tomato/light-table`, `#/tomato/live` and
+`#/flowers/phases/fixed`. Tomato opens first; Flowers is a separate teaching study.
 The same saved results, exact inputs, graphs, tables, receipts and exports work
 without a GPU or model download. Selecting a crop/background replays saved
 evidence; it does not improve the recognizer or run new inference.
@@ -22,7 +42,7 @@ checking the preserved publisher notices and project authority.
 ## 1. Clone and check storage
 
 ```sh
-git clone https://github.com/oba00/leaflab.git
+git clone --branch codex/team-demo-2026-10-26 https://github.com/oba00/leaflab.git
 cd leaflab
 python3 tools/storage_guard.py --preflight --incoming-bytes 536870912
 ```

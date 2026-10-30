@@ -1,5 +1,12 @@
 # Run and test the current LeafLab demo
 
+**30 October: the separately preserved Decision Playground is now also available.**
+Use the [extended-playground setup](DECISION_PLAYGROUND_TEAM.md) for the liked
+photo bench, two-photo challenge wall and102-flower class/error lens. This uses
+one small private retained-evidence packet read directly, without model/training
+setup or duplicate extraction. The unified Tomato/Flowers workbench below is
+still available and has not been replaced.
+
 **29 October: start with the [unified workbench setup](UNIFIED_WORKBENCH_TEAM.md).**
 The current review branch is `codex/team-demo-2026-10-26`; it connects Tomato,
 Flowers, Pull apart and the retained research tools at `/presenter/`.

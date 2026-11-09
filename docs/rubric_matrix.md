@@ -1,5 +1,113 @@
 # FYP-1 Rubric Matrix
 
+**2 November — shared understanding across the team and deliverables.**
+[Aligned whole-project pack](ALIGNED_TEAM_PACK_HANDOFF_20261102.md) connects
+purpose,model,controlled teaching,results,decisions and actual demo operation.
+Short scripts,illustrated explanation,complete separate Q&A and source/coverage
+maps support understandable presentation and critical analysis. Positive and
+negative evidence stay scoped. Tests/rendering/internal review are not measured
+rehearsal,independent scientific approval or guaranteed marks. Human checks remain.
+
+**2 November — main talk and viva preparation separated.**
+[44-slide deck and complete Q&A guide](MAIN_DECK_QA_HANDOFF_20261102.md) support
+presentation clarity, method explanation, reproducibility and critical analysis.
+Short answers retain controls, populations, uncertainty, failure cases and
+attribution. Verified files and internal review do not establish human readiness,
+new scientific evidence or a guaranteed grade. Human rehearsal remains.
+
+**2 November — clearer spoken explanation with unchanged evidence.**
+[Simple scripts and verification](SIMPLE_SCRIPTS_HANDOFF_20261102.md) support
+presentation/demo-viva clarity, method explanation and critical interpretation.
+Short cues and sentences preserve populations, teaching controls, uncertainty,
+harms and actual Run/Load distinctions. Editable notes and handouts agree;
+native note inspection supports readability, not measured rehearsal, scientific
+gain, independent human approval or a guaranteed score.
+
+**2 November — source-bound operation and matched presentation verified.**
+[Whole demo/PPT audit](WHOLE_DEMO_PRESENTATION_AUDIT_20261102.md) supports
+implementation effort, reproducibility, demonstration operation, presentation
+clarity and critical interpretation. Actual browser/model paths,607frontend/
+201backend checks and native editable50-slide inspection support engineering
+readiness. They do not establish new accuracy, validated disease rejection,
+causal interpretation, human/projector approval, novelty or any guaranteed grade.
+Existing scientific gains/harms and attribution remain unchanged.
+
+**2 November — control clarity corrected after user feedback.**
+[Real-controls update](DEMO_REAL_CONTROLS_20261102.md) supports Demo and
+Implementation Efforts: genuine controls, clear model effects, saved/draft
+distinction and accessible non-button help.576checks plus actual desktop flow
+and bounded internal review support implementation only. The preceding guide
+was rejected despite passing tests; no human/projector acceptance, scientific
+gain, diagnostic claim or guaranteed grade is inferred. Models/PPT unchanged.
+
+**2 November — clear operation, not another empirical gain.**
+[Action guide and evidence](DEMO_NEXT_ACTIONS_20261101.md) supports Prototype
+Demo, Implementation Efforts, reproducible operation and method communication.
+552software checks, actual browser interactions and bounded internal review
+support the engineering claim. They do not establish higher recognition,
+diagnostic rejection, causal explanations, human/projector approval or a grade.
+No new training was needed; fixed models/study values/PPT remain unchanged.
+
+**1 November — result interpretation and inspectable pixel provenance.**
+[Verified focused update](DEMO_RESULT_MEANING_AND_SPATIAL_EVIDENCE_20261101.md)
+supports Prototype Demo, Implementation Efforts, reproducibility and method
+communication.505software checks, actual browser flow and bounded internal
+review establish usable engineering, not a new accuracy/diagnostic/causal claim,
+human/projector acceptance, novelty or guaranteed grade. Training was not needed
+to improve this interface; Tomato's model-quality limits remain visible.
+
+**1 November — live-first implementation and presentation delivered.**
+[Verified handoff](LIVE_FIRST_COMPLETION_HANDOFF_20261101.md) supports Prototype
+Demo, Implementation Efforts, reproducibility and clear communication: actual
+Tomato/Flowers outputs, exact input bindings, useful image interaction, truthful
+Run/reuse/calculation states and editable source-backed50-slide narrative.
+Browser/native checks and internal AI reviews do not establish a new model gain,
+human/projector/scientific approval or any guaranteed grade. Rehearsal remains.
+
+**1 November — complete, source-bound model responses.**
+[Response repair](WORKSHOP_COMPLETED_RESPONSE_20261101.md) supplies actual A17/
+B17 outputs for both complementary inputs, clear execution states and preserved
+native provenance.365 software checks and actual native/browser proof support
+operability and reproducibility, not accuracy gains, novelty or human acceptance.
+Grey-masked inputs remain exploratory; failures and unfavorable labels stay.
+
+**1 November — readable controls and coherent native demo styling.**
+[Theme refinement](DEMO_THEME_REFINEMENT_20261101.md) supports usable technical
+implementation and presentation clarity through verified source/result framing,
+selection, keyboard focus and reduced motion. Actual browser and software checks
+are implementation evidence, not new model gains, human/projector acceptance,
+novelty, institutional approval or a grade.
+
+**1 November — operated implementation and a coherent, source-bound explanation.**
+[Finished demo and presentation](PRESENTATION_DEMO_ALIGNED_20261101.md) supports
+technical implementation, fair evaluation, reproducibility, critical discussion
+and presentation clarity. Actual input edits, both fixed students, exact captures
+and complete gains/harms connect to the editable 50-slide story. Browser/native
+checks and internal reviews are evidence of engineering, not a new model gain,
+mechanism, novelty, human/projector approval, institutional acceptance or a grade.
+
+**1 November — connected, inspectable image experimentation.**
+[Experiment workbench](WORKSHOP_EXPERIMENT_WORKBENCH_20261101.md) supports useful
+technical implementation and clear method communication: actual before/after
+pixels, both named students, exact branch inputs/outputs and complete outcome
+history. Saved arithmetic, new inference and aggregate study evidence stay
+distinct. Software/browser checks are not a new accuracy gain, causal mechanism,
+novelty, human/projector acceptance, institutional approval or a grade.
+
+**1 November — observable operation and clear model ownership.**
+[Clear model actions](WORKSHOP_CLEAR_ACTIONS_20261101.md) supports usable technical
+implementation, method communication and reproducibility. Saved replay, new
+inference and arithmetic are distinguished; stale clicks/recovery have tested
+boundaries. Software/browser checks are not new recognition evidence, human
+acceptance, originality, institutional approval or a grade.
+
+**1 November — inspectable implementation, not a new scientific claim.**
+[Model Duel](WORKSHOP_MODEL_DUEL_20261101.md) supports clear method communication,
+image-operated implementation, exact comparison and reproducibility. It makes
+model identity, actual inputs, all class scores and recorded/what-if differences
+inspectable. Software/browser evidence does not establish new accuracy, novel
+mechanism, human/projector acceptance, institutional approval or a grade.
+
 **20 October — A-048 completed-evidence integration.**
 The [completion pack](finishing/2026-10-20/README.md) supports problem framing,
 fair evaluation, reproducibility, technical communication and academic integrity:

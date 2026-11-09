@@ -1,14 +1,18 @@
 # Current Project Status
 
-**9 November — current Flower Lab team publication prepared.**
+**9 November — current Flower Lab source and presentation published.**
 [Current code, editable slides and Member 3 handoff](releases/FLOWER_LAB_TEAM_20261109.md).
 Fresh checks: 758 frontend and 445 backend/storage/feature-transfer unit tests
 passed; generated presenter entry matches source. Current Flower Lab, startup,
 upload-limit integrity, source/tests and compact presentation authoring records
-are selected for the existing private team branch. No new inference, training,
-service restart or slide edit. The 6.88 MB PPTX and current images-6 Member 3
-packet belong in a private Release, not oversized Git blobs. Commit/push and
-Release verification are in progress; this is not yet a publication receipt.
+are pushed as source commit 7dbf9cf on the existing private team branch.
+The [team Release](https://github.com/oba00/leaflab/releases/tag/flower-lab-team-2026-11-09)
+is published, not a draft: 21 assets / 18,463,569 bytes, with GitHub's stored
+sizes/SHA256 digests matching canonical local files. Editable 32-slide PPTX,
+preview, Members 1/2, current images-6 Member 3, team/Q&A and fonts are shared
+outside Git. No new inference, training, service restart or slide edit.
+Main remains unchanged. Teammates need the named branch; native models/journals
+are still separately provisioned. Human rehearsal/projector checks remain.
 
 **5 November — Flower Lab stage edition delivered.**
 [Stage kit, safe demo route and verification](FLOWER_LAB_STAGE_HANDOFF_20261105.md).

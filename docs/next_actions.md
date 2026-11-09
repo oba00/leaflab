@@ -1,12 +1,12 @@
 # Next Actions
 
-**Current 9 November — publish the completed team update, then rehearse.**
+**Current 9 November — teammates can update and rehearse.**
 [Use this current setup and presentation guide](releases/FLOWER_LAB_TEAM_20261109.md).
-Fresh 758 frontend / 445 backend checks pass. Publish the current exact-path
-source selection to codex/team-demo-2026-10-26 and verify the existing PPTX/PDF,
-Member 1/2, team/Q&A/fonts and replacement images-6 Member 3 Release assets.
-Do not merge main, copy models/journals into Git or restart the demo. Once
-published, teammates update the named branch and edit their own PowerPoint copy.
+Fresh 758 frontend / 445 backend checks pass. Source commit 7dbf9cf and the
+private presentation Release are published; all 21 asset sizes/SHA256 digests
+match. Fetch and update codex/team-demo-2026-10-26, not main; download the editable
+PPTX and scripts from the Release, then edit your own PowerPoint copy. No main
+merge, copied model/journal, demo restart or new training is required.
 Member 3 uses the new 5:30 multi-tool route; team target 20:30 needs human timing
 and physical projector checks. Older scripts and timing entries below are history.
 

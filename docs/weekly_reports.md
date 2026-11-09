@@ -1,13 +1,14 @@
 # Weekly Reports Index
 
-**9 November — current source and presentation sharing prepared.**
+**9 November — current source and presentation shared with the team.**
 Main inventoried and selected the completed source/tests/compact records,
 excluded generated output scratch trees, and verified 758 frontend plus 445
-backend/storage/research-unit tests. Prepared private Release sharing of the
-unchanged 32-slide PPTX and current Member 3 replacement. Source and binary
+backend/storage/research-unit tests. Pushed source commit 7dbf9cf and published
+the private Release: 21 assets / 18,463,569 bytes; stored byte/SHA checks match.
+The unchanged 32-slide PPTX and current Member 3 replacement are shared. Source and binary
 sharing remain separate; no training, model execution, service restart or slide
 regeneration. [Current guide](releases/FLOWER_LAB_TEAM_20261109.md).
-Publication verification is pending, not implied by local preparation.
+Native teammate asset provisioning and human rehearsal remain separate checks.
 
 **2 November — aligned whole-project, presentation and preparation pack.**
 [Latest delivery and verification](ALIGNED_TEAM_PACK_HANDOFF_20261102.md).

@@ -6,6 +6,8 @@ Main owns the existing-branch push and private binary Release. Existing finished
 scientific, implementation and review owners remain frozen; no replacement or
 routine wake. Fresh 758 frontend / 445 backend checks pass. This changes sharing
 and setup documentation, not experiments, native service or human approval.
+Source 7dbf9cf and its 21-asset private Release are published with matching
+stored byte/SHA readbacks. Existing owners remain frozen after this handoff.
 [Current handoff](releases/FLOWER_LAB_TEAM_20261109.md).
 
 **Latest 3 November — Flower Lab toolkit restoration complete.**

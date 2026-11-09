@@ -18,11 +18,13 @@
 
 ## Tasks
 
-- [ ] Inventory candidate source and existing artifacts; run storage preflight. Exclude output/ and node_modules before exact-path staging. Scan candidate text for credentials without printing possible secrets.
-- [ ] Run the complete presenter/workshop frontend suite, focused backend/startup/storage checks and feature-transfer unit tests. Check the generated presenter entry, Python syntax and whitespace. Resolve actual failures before committing.
-- [ ] Update README and a current teammate guide: branch update, exact existing evidence release/hash, separate native asset boundary, tests, presentation release and Member 3 replacement instructions.
-- [ ] Stage the explicit reviewed source/test/document list. Run the mandatory staged storage/size gate; inspect staged names and diff. Commit and normal-push the existing branch, then compare remote and local commit IDs.
-- [ ] Create one private repository Release targeting that pushed commit. Upload existing PPTX/PDF, Member 1/2 scripts, team/Q&A material, font/license files and the latest Member 3 ZIP without modifying or repacking them. Read back asset byte counts/digests before publishing the draft.
-- [ ] Record the verified commit/release URLs and remaining human rehearsal/native-provisioning boundaries in status, next actions, contribution and weekly handoff records. Push the compact final record and verify remote synchronization again.
+- [x] Inventory candidate source and existing artifacts; run storage preflight. Exclude output/ and node_modules before exact-path staging. Scan candidate text for credentials without printing possible secrets.
+- [x] Run the complete presenter/workshop frontend suite, focused backend/startup/storage checks and feature-transfer unit tests. Check the generated presenter entry, Python syntax and whitespace. Resolve actual failures before committing.
+- [x] Update README and a current teammate guide: branch update, exact existing evidence release/hash, separate native asset boundary, tests, presentation release and Member 3 replacement instructions.
+- [x] Stage the explicit reviewed source/test/document list. Run the mandatory staged storage/size gate; inspect staged names and diff. Commit and normal-push the existing branch, then compare remote and local commit IDs.
+- [x] Create one private repository Release targeting that pushed commit. Upload existing PPTX/PDF, Member 1/2 scripts, team/Q&A material, font/license files and the latest Member 3 ZIP without modifying or repacking them. Read back asset byte counts/digests before publishing the draft.
+- [x] Record the verified commit/release URLs and remaining human rehearsal/native-provisioning boundaries in status, next actions, contribution and weekly handoff records.
+
+Source commit 7dbf9cf and tag were read back from GitHub. Published Release 438891786 has 21 assets / 18,463,569 bytes with matching stored SHA256 digests. Final publication-record commit/push synchronization is checked in the closing operation, rather than embedding that commit's own hash into itself.
 
 Source changes in this task are publication documentation and generated-output exclusions, not a product redesign. No new product test is required for prose; existing source behavior is covered by the fresh suites above.

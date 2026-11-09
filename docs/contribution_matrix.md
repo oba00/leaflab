@@ -7,7 +7,8 @@ private release delivery. Earlier implementation/review contributions below
 are retained and not reassigned. No new scientific result or independent review
 is claimed. Existing editable slides are shared unchanged; the current Member 3
 guide explicitly supersedes older embedded demo notes. Commit/remote/Release
-verification remains pending at this preparation checkpoint.
+verification is complete: source 7dbf9cf, same remote branch/tag target, published
+private Release and 21 matching byte/SHA readbacks. No human review is inferred.
 
 **2 November — one connected project and team explanation.**
 Existing Presentation owner refined ten transition slides and synchronized44

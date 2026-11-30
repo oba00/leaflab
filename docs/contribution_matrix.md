@@ -1,5 +1,30 @@
 # Contribution Matrix
 
+**20 November — post-review manuscript (v3).** Main integrated the existing methods, statistics and literature comments into the private [teacher–student paper](research/FLOWERS102_TEACHER_STUDENT_PAPER_20261120.md). The contribution is editorial revision and verification, not new training or an external peer-review decision.
+
+**20 November — teacher–student paper revision.** Main joined archived validation
+teacher and student predictions, checked branch/fidelity/runner-up aggregates,
+and integrated the [revised paper and reproducibility record](research/FLOWERS102_TEACHER_STUDENT_PAPER_20261120.md).
+Computational checks are not human authorship, supervisor approval or peer review.
+
+**19 November — complete supervisor-review manuscript.** Main integrated the
+[Flowers102 article, supplement and editable handoff](research/FLOWERS102_SUPERVISOR_MANUSCRIPT_20261119.md).
+A bounded GPT-6.2 Astra numerical check reproduced the adjusted contrasts and
+class directions; this is not human authorship or scientific approval.
+
+**19 November — final Flowers102 manuscript plan.** Main mapped the October draft and
+existing studies to a [Flowers-only article and review plan](research/FLOWERS102_FINAL_PAPER_PLAN_20261119.md),
+including the 86 higher / 11 tied / 5 lower B-versus-A descriptive class counts
+from the retained results. Proposed writing roles do not establish authorship.
+Planning and self-check only; no new fits, manuscript revision or submission.
+
+**19 November — publication comparison preparation.** Main checked original
+papers against LeafLab's frozen Flowers102 methods and results, recording
+appropriate related work, directly controlled claims and cross-paper limits in
+the [comparison brief and reference handoff](research/FLOWERS102_PUBLICATION_COMPARISON_20261119.md).
+This records AI-assisted research and writing preparation, not human author
+contributions, independent review or publication approval.
+
 **9 November — team source and presentation publication.**
 Main owns exact-path source selection, storage/credential checks, fresh 758
 frontend and 445 backend/storage/research-unit checks, teammate setup docs and

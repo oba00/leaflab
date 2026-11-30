@@ -1,5 +1,31 @@
 # Weekly Reports Index
 
+**20 November — teacher–student paper after internal review.** [Revision 3](research/FLOWERS102_TEACHER_STUDENT_PAPER_20261120.md) distinguishes the measured training-recipe gain from its proposed spatial explanation, corrects the target-cache description and credits the closest precedents. An 11-page Word/PDF manuscript and verified supervisor bundle preserve all measured outcomes.
+
+**20 November — Flowers102 teacher–student manuscript.** A new editable paper
+and supplement distinguish direct teacher fidelity, branch responses, and the
+separate frozen official-test gain. See the [evidence and handoff](research/FLOWERS102_TEACHER_STUDENT_PAPER_20261120.md).
+No new fitting, inference, public release, or changes to the earlier manuscript.
+
+**19 November — full Flowers102 manuscript delivered for supervisor review.**
+The [manuscript handoff](research/FLOWERS102_SUPERVISOR_MANUSCRIPT_20261119.md)
+contains the 11-page paper, 7-page supplement, editable source and data-only
+verification. Human review, authorship and rights decisions remain; no new
+model training, outside release or submission was made.
+
+**19 November — final manuscript roadmap.** The [research paper plan](research/FLOWERS102_FINAL_PAPER_PLAN_20261119.md)
+specifies the central claim, abstract, exhibits, prior-art comparison, two possible
+venues, optional controls and a ten-working-day internal writing schedule. The
+next milestone is a human-checked results table and separate editable article,
+not more training or automatic public release.
+
+**19 November — preparation for the final paper.** The [Flowers102 publication
+comparison](research/FLOWERS102_PUBLICATION_COMPARISON_20261119.md) identifies
+prior work on matched views and cached crop targets, separates published context
+from the audited A–D comparison, and proposes a focused manuscript revision.
+The existing draft, demonstration and measurements are unchanged. No new fits
+or submission; the next step is manuscript revision and human review.
+
 **9 November — current source and presentation shared with the team.**
 Main inventoried and selected the completed source/tests/compact records,
 excluded generated output scratch trees, and verified 758 frontend plus 445
